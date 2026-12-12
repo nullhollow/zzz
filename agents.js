@@ -164,7 +164,7 @@ function filtered(){
   const q=state.query.trim().toLowerCase();
   return DATA.filter(d=>categories.every(k=>!state[k]||REFERENCE.agents[d.slug][k]===state[k])
     &&(state.min==null||d.stature_cm>=state.min)&&(state.max==null||d.stature_cm<=state.max)
-    &&(!q||[d.display,d.name_ja,d.name_zh,d['name_zh-Hant'],d.slug,...d.aliases,...d.stage.looks.map(l=>l.label),...categories.map(k=>fact(d,k))]
+    &&(!q||[d.display,d.name_ja,d.name_zh,d['name_zh-Hant'],d.slug,...d.aliases,...d.stage.looks.flatMap(l=>[l.label,outfitName(l.label)]),...categories.map(k=>fact(d,k))]
       .some(s=>s?.toLowerCase().includes(q))));
 }
 function localize(){
@@ -325,7 +325,7 @@ function openModal(slug,{section='stats',look}={}){
     <button class="btn" data-step="1" aria-label="${t('nextAgent')}">→</button>${closeButton()}</nav>
     <div class="profile-content">
       <div class="mimg">
-      ${looks.length>1?`<div class="ochips">${looks.map((l,i)=>`<button class="ochip${i===index?' on':''}" data-look="${i}" aria-pressed="${i===index}"><img alt="" src="${l.preview}">${esc(l.label||t('originalSkin'))}</button>`).join('')}</div>`:''}
+      ${looks.length>1?`<div class="ochips">${looks.map((l,i)=>`<button class="ochip${i===index?' on':''}" data-look="${i}" aria-pressed="${i===index}"><img alt="" src="${l.preview}">${esc(outfitName(l.label)||t('originalSkin'))}</button>`).join('')}</div>`:''}
       <div class="art-links"><button class="btn" id="viewOriginal">${t('viewOriginal')}</button>${actions}</div>
       </div>
       <button class="profile-portrait" style="--portrait-ink:${current.ink??d.stage.ink}">
@@ -351,7 +351,7 @@ function openModal(slug,{section='stats',look}={}){
     openModal(slug,{section:'art',look:+b.dataset.look});$('#modal .ochip.on').focus();
   };
   $('#viewOriginal').onclick=()=>ArtworkViewer.open(looks.map(l=>({
-    ...REFERENCE.art[l.preview.slice('character_images/faces/'.length)],label:nameOf(d)+' · '+(l.label||t('originalSkin'))
+    ...REFERENCE.art[l.preview.slice('character_images/faces/'.length)],label:nameOf(d)+' · '+(outfitName(l.label)||t('originalSkin'))
   })),I18N[state.lang],index);
   portrait.onclick=()=>{
     if(mctx.section==='art')$('#viewOriginal').click();
@@ -624,7 +624,7 @@ async function renderSelectedAgent(d,dx=-12,dy=0){
   selected.innerHTML=`<div class="agent-poster" style="--art-factor:${320*faceShare/face};--native-height:${art.height};--eye-x:${offset/320};--eye-y:${eye/320};--eye-line:${eyeLine}">
     <span class="poster-type" aria-hidden="true" style="--letters:${lettering.length}">${esc(lettering)}</span>
     <h2 class="poster-name">${esc(nameOf(d))}</h2>
-    <div class="agent-actions">${d.stage.looks.length>1?`<button class="btn" id="agentSkins" aria-haspopup="dialog" aria-label="${esc(t('stageSkins')+' · '+(look.label||t('originalSkin')))}">${esc(t('stageSkins'))}</button>`:''}
+    <div class="agent-actions">${d.stage.looks.length>1?`<button class="btn" id="agentSkins" aria-haspopup="dialog" aria-label="${esc(t('stageSkins')+' · '+(outfitName(look.label)||t('originalSkin')))}">${esc(t('stageSkins'))}</button>`:''}
     <button id="inspectAgent" class="btn primary">${esc(t('agentProfile'))} ↗</button><button id="pickAgent" class="btn"></button></div></div>
     <section class="agent-readout" aria-label="${esc(nameOf(d))}"><p class="agent-faction${identity&&refLabel(identity).length>26?' long':''}">${identity?`<small>${esc(t(fact.faction?'faction':'specialty'))}</small>${esc(refLabel(identity))}`:''}</p>
     <p class="agent-class">${esc(traits.join(' / '))}</p>
