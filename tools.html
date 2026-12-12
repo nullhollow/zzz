@@ -80,7 +80,13 @@ const siteTheme = (() => {
   <div id="activeFilters" class="active-filters"></div>
   <div class="wrap">
     <noscript><style>#grid{display:none}.controls,#settingsBtn{display:none}</style></noscript>
-    <section id="agentSelect" hidden><div id="selectedAgent"></div><div class="agent-selector"><div id="faceBank"></div></div></section>
+    <section id="agentSelect" hidden><div id="selectedAgent"></div><div class="agent-selector">
+      <button type="button" id="expandAgents" aria-expanded="false" aria-controls="faceBank">
+        <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M1 1h8v8H1zm10 0h8v8h-8zM1 11h8v8H1zm10 0h8v8h-8z"/></svg>
+        <span></span>
+      </button>
+      <div id="faceBank"></div>
+    </div></section>
   <details id="leaders" class="leaders"><summary data-i18n="leaders">Leaders</summary><section class="podstrip" id="podstrip" aria-label="Roster leaders"></section></details>
     <div id="cardsView" hidden><div class="grid" id="grid"></div></div>
 <div id="toolView" hidden></div><p id="empty" hidden data-i18n="noValues"></p>    <div id="tableView" hidden><details class="rowpicker" id="columnPicker"><summary data-i18n="tableColumns">Columns</summary><div id="columnOptions" class="rowoptions"></div></details><div class="tablewrap"><table id="tbl">
@@ -105,7 +111,7 @@ const siteTheme = (() => {
     <div class="viewtoggle" id="unitToggle"><button id="uCm" type="button" aria-pressed="true">CM</button><button id="uIn" type="button" aria-pressed="false">IN</button></div>
   </fieldset>
   <div class="settings-selects">
-    <label for="lang"><span data-i18n="language">Language</span><select id="lang"><option value="en">English</option><option value="ja">日本語</option><option value="zh">中文</option></select></label>
+    <label for="lang"><span data-i18n="language">Language</span><select id="lang"><option value="en">English</option><option value="ja">日本語</option><option value="zh">简体中文</option><option value="zh-Hant">繁體中文</option></select></label>
     <label for="theme"><span data-i18n="theme">Theme</span><select id="theme"><option value="system" data-i18n="systemTheme">System</option><option value="dark" data-i18n="dark">Dark</option><option value="light" data-i18n="light">Light</option></select></label>
   </div>
   <button class="btn primary" id="settingsDone" type="button" data-i18n="doneSettings">Done</button>

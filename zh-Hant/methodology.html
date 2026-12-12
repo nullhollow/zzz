@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0B0C"><meta name="color-scheme" content="dark light">
+<title>身高說明 · ZZZ Agents</title><meta name="description" content="原表身高包含耳朵時，按頭頂高度比較。雅的身高為152.1釐米，含耳朵為170釐米。卡芙卡的172釐米為含鞋跟的模型估算值。艾爾妲的176釐米不含角和鞋。柱形圖採用統一比例，立繪因姿勢不同，不能直接比較身高。">
+<link rel="canonical" href="https://nullhollow.github.io/zzz/zh-Hant/methodology.html">
+<meta property="og:title" content="身高說明 · ZZZ Agents"><meta property="og:url" content="https://nullhollow.github.io/zzz/zh-Hant/methodology.html">
+<meta property="og:description" content="原表身高包含耳朵時，按頭頂高度比較。雅的身高為152.1釐米，含耳朵為170釐米。卡芙卡的172釐米為含鞋跟的模型估算值。艾爾妲的176釐米不含角和鞋。柱形圖採用統一比例，立繪因姿勢不同，不能直接比較身高。">
+<link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../favicon.svg">
+<script>/* Run before styles paint. An explicit URL or saved choice overrides the browser. */
+const siteTheme = (() => {
+  const valid = value => ['system', 'light', 'dark'].includes(value);
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  let preference = 'system';
+  try {
+    const saved = localStorage.getItem('zzz-agents-theme');
+    if (valid(saved)) preference = saved;
+  } catch (_) {}
+  const shared = new URLSearchParams(location.hash.slice(1)).get('th');
+  if (valid(shared)) preference = shared;
+  function paint() {
+    const resolved = preference === 'system' ? (media.matches ? 'light' : 'dark') : preference;
+    document.documentElement.dataset.theme = resolved;
+    document.documentElement.dataset.themePreference = preference;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = resolved === 'light' ? '#F2F4F6' : '#0B0B0C';
+  }
+  media.addEventListener('change', () => { if (preference === 'system') paint(); });
+  paint();
+  return {
+    get preference() { return preference; },
+    set(value) {
+      preference = valid(value) ? value : 'system';
+      try { localStorage.setItem('zzz-agents-theme', preference); } catch (_) {}
+      paint();
+    }
+  };
+})();
+</script>
+<link rel="preload" href="https://nullhollow.github.io/zzz-measurements/fonts/ZZZ-Hongmeng-web.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css"><link rel="stylesheet" href="../agents.css">
+<link rel="alternate" hreflang="en" href="https://nullhollow.github.io/zzz/methodology.html"><link rel="alternate" hreflang="ja" href="https://nullhollow.github.io/zzz/ja/methodology.html"><link rel="alternate" hreflang="zh-Hans" href="https://nullhollow.github.io/zzz/zh/methodology.html"><link rel="alternate" hreflang="zh-Hant" href="https://nullhollow.github.io/zzz/zh-Hant/methodology.html"></head><body><nav class="site-nav" aria-label="ZZZ"><a href="../index.html#lang=zh-Hant" id="agentsLink" data-i18n="agentsView">代理人</a><a href="../tools.html#lang=zh-Hant" id="toolsLink" data-i18n="tools">工具</a><a href="../favourites.html#lang=zh-Hant" id="favouritesLink" data-i18n="favouritesNav">最愛排行</a><a href="../studio.html?lang=zh-Hant" id="studioLink" data-i18n="studio">工作室</a><a href="../stage.html?lang=zh-Hant" id="stageLink" data-i18n="artStage">舞台</a></nav><main class="wrap profile"><div class="languages"><a lang="en" href="../methodology.html">English</a> · <a lang="ja" href="../ja/methodology.html">日本語</a> · <a lang="zh" href="../zh/methodology.html">简体中文</a> · <a lang="zh-Hant" href="../zh-Hant/methodology.html">繁體中文</a></div><h1>身高說明</h1><p class="about">原表身高包含耳朵時，按頭頂高度比較。雅的身高為152.1釐米，含耳朵為170釐米。卡芙卡的172釐米為含鞋跟的模型估算值。艾爾妲的176釐米不含角和鞋。柱形圖採用統一比例，立繪因姿勢不同，不能直接比較身高。</p><a class="btn" href="../tools.html#lang=zh-Hant">身高排列 ↗</a></main><footer><div class="fbox"><div class="mark"><span>ZZZ AGENTS</span></div>
+<div class="flinks"><a id="methodologyLink" href="../zh-Hant/methodology.html" data-i18n="methodology">身高說明</a>
+<a href="https://github.com/nullhollow/zzz" data-i18n="sourceRepository">原始碼</a></div>Art © HoYoverse</div></footer></body></html>

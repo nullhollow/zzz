@@ -6,7 +6,7 @@ function finish(){
   if(!squad.length)squad=starters;
   if(!squad.includes(state.agent))squad=[state.agent,...squad.slice(0,3)];
   root.innerHTML=`<section class="finish">
-    <div class="finish-top"><h1>${t('Photo finish','順位レース','排位赛')}</h1>
+    <div class="finish-top"><h1>${t('Photo finish','順位レース','排位赛','排位賽')}</h1>
       ${metrics()}
     </div>
     <p class="rank-guide"></p>
@@ -52,13 +52,13 @@ function finish(){
     for(const button of root.querySelectorAll('[data-metric]'))button.setAttribute('aria-pressed',String(button.dataset.metric===state.metric));
     $('#focusLine').innerHTML=`<h2>${esc(name(active))}</h2>`+metricKeys.map(key=>
       `<div><span>${metric(key)}</span><b>${format(value(active,key))}</b></div>`).join('')+`<span>${unit()}</span>`;
-    $('#swap').textContent=t('Replace','入れ替え','换人')+' · '+name(active);
-    $('#near').textContent=t('Find closest 3','近い3人を選ぶ','找最接近的三人');
+    $('#swap').textContent=t('Replace','入れ替え','换人','換人')+' · '+name(active);
+    $('#near').textContent=t('Find closest 3','近い3人を選ぶ','找最接近的三人','找最接近的三人');
     $('#near').disabled=value(active)==null;
     const link=$('#compare');
     link.href='index.html#'+new URLSearchParams({lang:state.language,c:sorted.map(d=>d.slug).join(','),agent:active.slug});
-    link.textContent=t('Send to comparison','比較に送る','加入对比')+' ↗';
-    $('.rank-guide').textContent=t('Tallest first','身長の高い順','按身高从高到低排列');
+    link.textContent=t('Send to comparison','比較に送る','加入对比','加入比較')+' ↗';
+    $('.rank-guide').textContent=t('Tallest first','身長の高い順','按身高从高到低排列','按身高從高到低排列');
     sync();
   }
   function select(e){
