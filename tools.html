@@ -36,9 +36,12 @@ const siteTheme = (() => {
   };
 })();
 </script>
-<link rel="preload" href="https://nullhollow.github.io/zzz-measurements/fonts/ZZZ-Hongmeng-web.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="agents.css">
-</head><body data-page="roster"><a class="skip" href="#main" data-i18n="agentsView">Agents</a>
+<script>(()=>{
+  let lang=new URLSearchParams(location.hash.slice(1)).get('lang');
+  if(!lang)try{lang=localStorage.getItem('zzz-agents-lang');}catch{}
+  if(['en','ja','zh','zh-Hant'].includes(lang))document.documentElement.lang=lang;
+})();</script></head><body data-page="roster"><a class="skip" href="#main" data-i18n="agentsView">Agents</a>
 <nav class="site-nav" aria-label="ZZZ"><a href="index.html#lang=en" id="agentsLink" data-i18n="agentsView">Agents</a><a href="tools.html#lang=en" id="toolsLink" data-i18n="tools" aria-current="page">Tools</a><a href="favourites.html#lang=en" id="favouritesLink" data-i18n="favouritesNav">Favourites</a><a href="studio.html?lang=en" id="studioLink" data-i18n="studio">Studio</a><a href="stage.html?lang=en" id="stageLink" data-i18n="artStage">Stage</a></nav><header class="hero">
   <div class="dots"></div>
   <span class="hero-side">ZENLESS ZONE ZERO · AGENTS</span>

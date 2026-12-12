@@ -19,7 +19,7 @@ readRoute();
 const t=(en,ja,zh,hant)=>({en,ja,zh,'zh-Hant':hant})[state.language];
 const name=d=>d['name_'+state.language]||d.display;
 const metric=()=>t('Height','身長','身高','身高');
-const unit=()=>t('cm','cm','厘米','釐米');
+const unit=()=>t('cm','cm','厘米','厘米');
 const usesHeight=scene=>scene==='tuner'||scene==='finish';
 let readings;
 async function loadReadings(){
