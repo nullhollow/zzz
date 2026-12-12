@@ -1,0 +1,43 @@
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0B0C"><meta name="color-scheme" content="dark light">
+<title>キング・シーザー · ZZZ Agents</title><meta name="description" content="キング・シーザー · 身長 176.0 cm · Zenless Zone Zero">
+<link rel="canonical" href="https://nullhollow.github.io/zzz/ja/characters/caesar.html">
+<meta property="og:title" content="キング・シーザー · ZZZ Agents"><meta property="og:url" content="https://nullhollow.github.io/zzz/ja/characters/caesar.html">
+<meta property="og:description" content="キング・シーザー · 身長 176.0 cm · Zenless Zone Zero">
+<link rel="manifest" href="../../manifest.webmanifest"><link rel="icon" href="../../favicon.svg">
+<script>/* Run before styles paint. An explicit URL or saved choice overrides the browser. */
+const siteTheme = (() => {
+  const valid = value => ['system', 'light', 'dark'].includes(value);
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  let preference = 'system';
+  try {
+    const saved = localStorage.getItem('zzz-agents-theme');
+    if (valid(saved)) preference = saved;
+  } catch (_) {}
+  const shared = new URLSearchParams(location.hash.slice(1)).get('th');
+  if (valid(shared)) preference = shared;
+  function paint() {
+    const resolved = preference === 'system' ? (media.matches ? 'light' : 'dark') : preference;
+    document.documentElement.dataset.theme = resolved;
+    document.documentElement.dataset.themePreference = preference;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = resolved === 'light' ? '#F2F4F6' : '#0B0B0C';
+  }
+  media.addEventListener('change', () => { if (preference === 'system') paint(); });
+  paint();
+  return {
+    get preference() { return preference; },
+    set(value) {
+      preference = valid(value) ? value : 'system';
+      try { localStorage.setItem('zzz-agents-theme', preference); } catch (_) {}
+      paint();
+    }
+  };
+})();
+</script>
+<link rel="preload" href="https://nullhollow.github.io/zzz-measurements/fonts/ZZZ-Hongmeng-web.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../agents.css">
+<link rel="alternate" hreflang="en" href="https://nullhollow.github.io/zzz/characters/caesar.html"><link rel="alternate" hreflang="ja" href="https://nullhollow.github.io/zzz/ja/characters/caesar.html"><link rel="alternate" hreflang="zh-Hans" href="https://nullhollow.github.io/zzz/zh/characters/caesar.html"></head><body><nav class="site-nav" aria-label="ZZZ"><a href="../../index.html#lang=ja" id="agentsLink" data-i18n="agentsView">エージェント</a><a href="../../tools.html#lang=ja" id="toolsLink" data-i18n="tools">ツール</a><a href="../../favourites.html#lang=ja" id="favouritesLink" data-i18n="favouritesNav">推しランキング</a><a href="../../studio.html?lang=ja" id="studioLink" data-i18n="studio">スタジオ</a><a href="../../stage.html?lang=ja" id="stageLink" data-i18n="artStage">ステージ</a></nav><main class="wrap profile"><div class="languages"><a lang="en" href="../../characters/caesar.html">English</a> · <a lang="ja" href="../../ja/characters/caesar.html">日本語</a> · <a lang="zh" href="../../zh/characters/caesar.html">中文</a></div><h1>キング・シーザー</h1><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"キング・シーザー","url":"https://nullhollow.github.io/zzz/ja/characters/caesar.html","height":{"@type":"QuantitativeValue","value":176.0,"unitCode":"CMT"},"image":"https://nullhollow.github.io/zzz/originals/caesar.png"}</script><div class="profile-body"><a class="full-art" data-art-index="0" href="../../originals/caesar.png"><img src="../../originals/caesar.png" alt="キング・シーザー"></a><div><div class="active-metric"><span>身長</span><strong>176.0 cm · 69.3 in</strong></div><dl class="agent-facts"><div><dt>陣営</dt><dd>カリュドーンの子</dd></div><div><dt>属性</dt><dd>物理</dd></div><div><dt>特性</dt><dd>防護</dd></div><div><dt>レアリティ</dt><dd>S</dd></div><div><dt>実装日</dt><dd>2024-09-25</dd></div><div><dt>バージョン</dt><dd>1.2</dd></div></dl><div class="reference-links"><a href="https://zenless.hoyoverse.com/ja-jp/character?id=125210">公式紹介 ↗</a><a href="https://zenless-zone-zero.fandom.com/wiki/Caesar_King">情報出典 ↗</a></div><div class="art-links"><a class="btn primary" href="../../stage.html?agent=caesar&amp;lang=ja#stage">ステージ ↗</a><a class="btn" href="../../studio.html?agent=caesar&amp;lang=ja#pass">パス発行 ↗</a></div><h2>オリジナル画像</h2><div class="gallery"><a href="../../originals/caesar.png" data-art-index="0"><img loading="lazy" alt="" src="../../character_images/faces/caesar.webp">初期衣装</a></div></div></div><script type="application/json" id="artworkConfig">{"items":[{"file":"../../originals/caesar.png","width":1416,"height":1908,"bytes":882977,"sha256":"bcd9d6482c32c2be3a7301346658328c037b8179a2e889dabd4c896b332207ed","source":"https://static.wikia.nocookie.net/zenless-zone-zero/images/b/b8/Agent_Caesar_King_Portrait.png/revision/latest?cb=20240925031439&format=original","page":"https://zenless-zone-zero.fandom.com/wiki/File:Agent_Caesar_King_Portrait.png","format":"PNG","label":"キング・シーザー · 初期衣装"}],"copy":{"originalViewer":"オリジナル画像","previousArt":"前の画像","nextArt":"次の画像","zoomArt":"拡大率","fitArt":"全体を表示","backgroundArt":"背景","neutralArt":"グレー","light":"ライト","dark":"ダーク","close":"閉じる","loadingArt":"元画像を読み込み中…","failedArt":"元画像を読み込めませんでした。再試行するか、出典を開いてください。","downloadOriginal":"元のPNGを保存","sourceOriginal":"元画像の出典","retryArt":"再試行","artCredit":"画像 © HoYoverse。取得した元ファイルを、リサイズ・再圧縮せずに表示しています。"}}</script><script src="../../artwork.js"></script></main><footer><div class="fbox"><div class="mark"><span>ZZZ AGENTS</span></div>
+<div class="flinks"><a id="methodologyLink" href="../../ja/methodology.html" data-i18n="methodology">身長について</a>
+<a href="https://github.com/nullhollow/zzz" data-i18n="sourceRepository">ソースコード</a></div>Art © HoYoverse</div></footer></body></html>

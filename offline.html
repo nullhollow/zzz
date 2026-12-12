@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0B0C"><meta name="color-scheme" content="dark light">
+<title>ZZZ Agents</title><meta name="description" content="">
+<link rel="canonical" href="https://nullhollow.github.io/zzz/">
+<meta property="og:title" content="ZZZ Agents"><meta property="og:url" content="https://nullhollow.github.io/zzz/">
+<meta property="og:description" content="">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="favicon.svg">
+<script>/* Run before styles paint. An explicit URL or saved choice overrides the browser. */
+const siteTheme = (() => {
+  const valid = value => ['system', 'light', 'dark'].includes(value);
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  let preference = 'system';
+  try {
+    const saved = localStorage.getItem('zzz-agents-theme');
+    if (valid(saved)) preference = saved;
+  } catch (_) {}
+  const shared = new URLSearchParams(location.hash.slice(1)).get('th');
+  if (valid(shared)) preference = shared;
+  function paint() {
+    const resolved = preference === 'system' ? (media.matches ? 'light' : 'dark') : preference;
+    document.documentElement.dataset.theme = resolved;
+    document.documentElement.dataset.themePreference = preference;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = resolved === 'light' ? '#F2F4F6' : '#0B0B0C';
+  }
+  media.addEventListener('change', () => { if (preference === 'system') paint(); });
+  paint();
+  return {
+    get preference() { return preference; },
+    set(value) {
+      preference = valid(value) ? value : 'system';
+      try { localStorage.setItem('zzz-agents-theme', preference); } catch (_) {}
+      paint();
+    }
+  };
+})();
+</script>
+<link rel="preload" href="https://nullhollow.github.io/zzz-measurements/fonts/ZZZ-Hongmeng-web.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="agents.css">
+</head><body><main class="wrap"><h1>ZZZ Agents</h1><p>You’re offline · オフラインです · 当前处于离线状态</p><a href="./">Agents</a></main></body></html>

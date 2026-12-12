@@ -1,0 +1,43 @@
+<!doctype html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0B0C"><meta name="color-scheme" content="dark light">
+<title>ビビアン · ZZZ Agents</title><meta name="description" content="ビビアン · 身長 162.0 cm · Zenless Zone Zero">
+<link rel="canonical" href="https://nullhollow.github.io/zzz/ja/characters/vivian.html">
+<meta property="og:title" content="ビビアン · ZZZ Agents"><meta property="og:url" content="https://nullhollow.github.io/zzz/ja/characters/vivian.html">
+<meta property="og:description" content="ビビアン · 身長 162.0 cm · Zenless Zone Zero">
+<link rel="manifest" href="../../manifest.webmanifest"><link rel="icon" href="../../favicon.svg">
+<script>/* Run before styles paint. An explicit URL or saved choice overrides the browser. */
+const siteTheme = (() => {
+  const valid = value => ['system', 'light', 'dark'].includes(value);
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  let preference = 'system';
+  try {
+    const saved = localStorage.getItem('zzz-agents-theme');
+    if (valid(saved)) preference = saved;
+  } catch (_) {}
+  const shared = new URLSearchParams(location.hash.slice(1)).get('th');
+  if (valid(shared)) preference = shared;
+  function paint() {
+    const resolved = preference === 'system' ? (media.matches ? 'light' : 'dark') : preference;
+    document.documentElement.dataset.theme = resolved;
+    document.documentElement.dataset.themePreference = preference;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = resolved === 'light' ? '#F2F4F6' : '#0B0B0C';
+  }
+  media.addEventListener('change', () => { if (preference === 'system') paint(); });
+  paint();
+  return {
+    get preference() { return preference; },
+    set(value) {
+      preference = valid(value) ? value : 'system';
+      try { localStorage.setItem('zzz-agents-theme', preference); } catch (_) {}
+      paint();
+    }
+  };
+})();
+</script>
+<link rel="preload" href="https://nullhollow.github.io/zzz-measurements/fonts/ZZZ-Hongmeng-web.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../agents.css">
+<link rel="alternate" hreflang="en" href="https://nullhollow.github.io/zzz/characters/vivian.html"><link rel="alternate" hreflang="ja" href="https://nullhollow.github.io/zzz/ja/characters/vivian.html"><link rel="alternate" hreflang="zh-Hans" href="https://nullhollow.github.io/zzz/zh/characters/vivian.html"></head><body><nav class="site-nav" aria-label="ZZZ"><a href="../../index.html#lang=ja" id="agentsLink" data-i18n="agentsView">エージェント</a><a href="../../tools.html#lang=ja" id="toolsLink" data-i18n="tools">ツール</a><a href="../../favourites.html#lang=ja" id="favouritesLink" data-i18n="favouritesNav">推しランキング</a><a href="../../studio.html?lang=ja" id="studioLink" data-i18n="studio">スタジオ</a><a href="../../stage.html?lang=ja" id="stageLink" data-i18n="artStage">ステージ</a></nav><main class="wrap profile"><div class="languages"><a lang="en" href="../../characters/vivian.html">English</a> · <a lang="ja" href="../../ja/characters/vivian.html">日本語</a> · <a lang="zh" href="../../zh/characters/vivian.html">中文</a></div><h1>ビビアン</h1><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"ビビアン","url":"https://nullhollow.github.io/zzz/ja/characters/vivian.html","height":{"@type":"QuantitativeValue","value":162.0,"unitCode":"CMT"},"image":"https://nullhollow.github.io/zzz/originals/vivian.png"}</script><div class="profile-body"><a class="full-art" data-art-index="0" href="../../originals/vivian.png"><img src="../../originals/vivian.png" alt="ビビアン"></a><div><div class="active-metric"><span>身長</span><strong>162.0 cm · 63.8 in</strong></div><dl class="agent-facts"><div><dt>陣営</dt><dd>「モッキンバード」</dd></div><div><dt>属性</dt><dd>エーテル</dd></div><div><dt>特性</dt><dd>異常</dd></div><div><dt>レアリティ</dt><dd>S</dd></div><div><dt>実装日</dt><dd>2025-04-23</dd></div><div><dt>バージョン</dt><dd>1.7</dd></div></dl><div class="reference-links"><a href="https://zenless.hoyoverse.com/ja-jp/character?id=154605">公式紹介 ↗</a><a href="https://zenless-zone-zero.fandom.com/wiki/Vivian_Banshee">情報出典 ↗</a></div><div class="art-links"><a class="btn primary" href="../../stage.html?agent=vivian&amp;lang=ja#stage">ステージ ↗</a><a class="btn" href="../../studio.html?agent=vivian&amp;lang=ja#pass">パス発行 ↗</a><a class="btn" href="../../studio.html?agent=vivian&amp;lang=ja#wardrobe">衣装ラボ ↗</a></div><h2>オリジナル画像</h2><div class="gallery"><a href="../../originals/vivian.png" data-art-index="0"><img loading="lazy" alt="" src="../../character_images/faces/vivian.webp">初期衣装</a><a href="../../originals/vivian_swimsuit.png" data-art-index="1"><img loading="lazy" alt="" src="../../character_images/faces/vivian_swimsuit.webp">Iris of the Shore</a></div></div></div><script type="application/json" id="artworkConfig">{"items":[{"file":"../../originals/vivian.png","width":1468,"height":2680,"bytes":1385283,"sha256":"52ac860f7e51d1e83f991e8ea1495128e14a0a255017c9b52d46044bc5539211","source":"https://static.wikia.nocookie.net/zenless-zone-zero/images/f/f5/Agent_Vivian_Banshee_Portrait.png/revision/latest?cb=20250423003356&format=original","page":"https://zenless-zone-zero.fandom.com/wiki/File:Agent_Vivian_Banshee_Portrait.png","format":"PNG","label":"ビビアン · 初期衣装"},{"file":"../../originals/vivian_swimsuit.png","width":1280,"height":2704,"bytes":1177314,"sha256":"aabeb39f59c28c8845781fc58fca87201204e5fb9e400ff9c486335e9edbd0b4","source":"https://static.wikia.nocookie.net/zenless-zone-zero/images/a/a3/Agent_Vivian_Banshee_Iris_of_the_Shore_Portrait.png/revision/latest?cb=20251015180206&format=original","page":"https://zenless-zone-zero.fandom.com/wiki/File:Agent_Vivian_Banshee_Iris_of_the_Shore_Portrait.png","format":"PNG","label":"ビビアン · Iris of the Shore"}],"copy":{"originalViewer":"オリジナル画像","previousArt":"前の画像","nextArt":"次の画像","zoomArt":"拡大率","fitArt":"全体を表示","backgroundArt":"背景","neutralArt":"グレー","light":"ライト","dark":"ダーク","close":"閉じる","loadingArt":"元画像を読み込み中…","failedArt":"元画像を読み込めませんでした。再試行するか、出典を開いてください。","downloadOriginal":"元のPNGを保存","sourceOriginal":"元画像の出典","retryArt":"再試行","artCredit":"画像 © HoYoverse。取得した元ファイルを、リサイズ・再圧縮せずに表示しています。"}}</script><script src="../../artwork.js"></script></main><footer><div class="fbox"><div class="mark"><span>ZZZ AGENTS</span></div>
+<div class="flinks"><a id="methodologyLink" href="../../ja/methodology.html" data-i18n="methodology">身長について</a>
+<a href="https://github.com/nullhollow/zzz" data-i18n="sourceRepository">ソースコード</a></div>Art © HoYoverse</div></footer></body></html>

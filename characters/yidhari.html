@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B0B0C"><meta name="color-scheme" content="dark light">
+<title>Yidhari · ZZZ Agents</title><meta name="description" content="Yidhari · Height 171.0 cm · Zenless Zone Zero">
+<link rel="canonical" href="https://nullhollow.github.io/zzz/characters/yidhari.html">
+<meta property="og:title" content="Yidhari · ZZZ Agents"><meta property="og:url" content="https://nullhollow.github.io/zzz/characters/yidhari.html">
+<meta property="og:description" content="Yidhari · Height 171.0 cm · Zenless Zone Zero">
+<link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../favicon.svg">
+<script>/* Run before styles paint. An explicit URL or saved choice overrides the browser. */
+const siteTheme = (() => {
+  const valid = value => ['system', 'light', 'dark'].includes(value);
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  let preference = 'system';
+  try {
+    const saved = localStorage.getItem('zzz-agents-theme');
+    if (valid(saved)) preference = saved;
+  } catch (_) {}
+  const shared = new URLSearchParams(location.hash.slice(1)).get('th');
+  if (valid(shared)) preference = shared;
+  function paint() {
+    const resolved = preference === 'system' ? (media.matches ? 'light' : 'dark') : preference;
+    document.documentElement.dataset.theme = resolved;
+    document.documentElement.dataset.themePreference = preference;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = resolved === 'light' ? '#F2F4F6' : '#0B0B0C';
+  }
+  media.addEventListener('change', () => { if (preference === 'system') paint(); });
+  paint();
+  return {
+    get preference() { return preference; },
+    set(value) {
+      preference = valid(value) ? value : 'system';
+      try { localStorage.setItem('zzz-agents-theme', preference); } catch (_) {}
+      paint();
+    }
+  };
+})();
+</script>
+<link rel="preload" href="https://nullhollow.github.io/zzz-measurements/fonts/ZZZ-Hongmeng-web.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css"><link rel="stylesheet" href="../agents.css">
+<link rel="alternate" hreflang="en" href="https://nullhollow.github.io/zzz/characters/yidhari.html"><link rel="alternate" hreflang="ja" href="https://nullhollow.github.io/zzz/ja/characters/yidhari.html"><link rel="alternate" hreflang="zh-Hans" href="https://nullhollow.github.io/zzz/zh/characters/yidhari.html"></head><body><nav class="site-nav" aria-label="ZZZ"><a href="../index.html#lang=en" id="agentsLink" data-i18n="agentsView">Agents</a><a href="../tools.html#lang=en" id="toolsLink" data-i18n="tools">Tools</a><a href="../favourites.html#lang=en" id="favouritesLink" data-i18n="favouritesNav">Favourites</a><a href="../studio.html?lang=en" id="studioLink" data-i18n="studio">Studio</a><a href="../stage.html?lang=en" id="stageLink" data-i18n="artStage">Stage</a></nav><main class="wrap profile"><div class="languages"><a lang="en" href="../characters/yidhari.html">English</a> · <a lang="ja" href="../ja/characters/yidhari.html">日本語</a> · <a lang="zh" href="../zh/characters/yidhari.html">中文</a></div><h1>Yidhari</h1><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Yidhari","url":"https://nullhollow.github.io/zzz/characters/yidhari.html","height":{"@type":"QuantitativeValue","value":171.0,"unitCode":"CMT"},"image":"https://nullhollow.github.io/zzz/originals/yidhari.png"}</script><div class="profile-body"><a class="full-art" data-art-index="0" href="../originals/yidhari.png"><img src="../originals/yidhari.png" alt="Yidhari"></a><div><div class="active-metric"><span>Height</span><strong>171.0 cm · 67.3 in</strong></div><dl class="agent-facts"><div><dt>Faction</dt><dd>Spook Shack</dd></div><div><dt>Attribute</dt><dd>Ice</dd></div><div><dt>Specialty</dt><dd>Rupture</dd></div><div><dt>Rank</dt><dd>S</dd></div><div><dt>Release date</dt><dd>2025-11-05</dd></div><div><dt>Version</dt><dd>2.3</dd></div></dl><div class="reference-links"><a href="https://zenless.hoyoverse.com/en-us/character?id=158997">Official profile ↗</a><a href="https://zenless-zone-zero.fandom.com/wiki/Yidhari_Murphy">Reference source ↗</a></div><div class="art-links"><a class="btn primary" href="../stage.html?agent=yidhari&amp;lang=en#stage">Stage ↗</a><a class="btn" href="../studio.html?agent=yidhari&amp;lang=en#pass">Agent Pass ↗</a></div><h2>Original artwork</h2><div class="gallery"><a href="../originals/yidhari.png" data-art-index="0"><img loading="lazy" alt="" src="../character_images/faces/yidhari.webp">Original skin</a></div></div></div><script type="application/json" id="artworkConfig">{"items":[{"file":"../originals/yidhari.png","width":1252,"height":2260,"bytes":1152612,"sha256":"66eb62b46dc72f48631c2246e5d868f186de3142c73f43b5857f179177fbc7b8","source":"https://static.wikia.nocookie.net/zenless-zone-zero/images/0/03/Agent_Yidhari_Murphy_Portrait.png/revision/latest?cb=20251015180526&format=original","page":"https://zenless-zone-zero.fandom.com/wiki/File:Agent_Yidhari_Murphy_Portrait.png","format":"PNG","label":"Yidhari · Original skin"}],"copy":{"originalViewer":"Original artwork","previousArt":"Previous artwork","nextArt":"Next artwork","zoomArt":"Zoom","fitArt":"Fit","backgroundArt":"Background","neutralArt":"Neutral","light":"Light","dark":"Dark","close":"Close","loadingArt":"Loading original…","failedArt":"Could not load the original. Retry or open its source.","downloadOriginal":"Download original PNG","sourceOriginal":"Source original","retryArt":"Retry","artCredit":"Artwork © HoYoverse. Original source file, without resizing or re-encoding."}}</script><script src="../artwork.js"></script></main><footer><div class="fbox"><div class="mark"><span>ZZZ AGENTS</span></div>
+<div class="flinks"><a id="methodologyLink" href="../methodology.html" data-i18n="methodology">About height</a>
+<a href="https://github.com/nullhollow/zzz" data-i18n="sourceRepository">Source repository</a></div>Art © HoYoverse</div></footer></body></html>
